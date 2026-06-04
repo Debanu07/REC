@@ -1,0 +1,10 @@
+WINDOW_SIZE = 32
+LATENT_DIM = 8
+BATCH_SIZE = 64
+EPOCHS = 50
+LEARNING_RATE = 1e-3
+
+RAW_DATA_DIR = "data/raw"
+PROCESSED_DATA_DIR = "data/processed"
+OUTPUT_DIR = "outputs"
+

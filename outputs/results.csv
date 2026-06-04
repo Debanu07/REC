@@ -1,0 +1,2 @@
+MSE,RMSE,MAE,Compression Ratio,Bandwidth Savings (%),Acceptance Rate (%),Average Proposal Count,Minimum Proposal Count,Maximum Proposal Count,Average Accepted Index,Latent Efficiency
+0.023554544058781136,0.15347489716165683,0.1068178310442097,12.0,91.66666666666666,1.1526720583571202,86.7549441100602,26,205,43.90885640584695,509.45562246916745
